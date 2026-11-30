@@ -1,6 +1,6 @@
 {
- "collecte": "2026-11-27T16:34:51+00:00",
- "nb": 10,
+ "collecte": "2026-11-30T16:34:43+00:00",
+ "nb": 11,
  "note": "inflexion-points-technology: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; naxicap: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; raise: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; tikehau-capital: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; ardian: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; natixis: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; la-banque-postale: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape",
  "offres": [
   {
@@ -71,17 +71,16 @@
   },
   {
    "source": "Welcome to the Jungle",
-   "entreprise": "Blanche Capital",
+   "entreprise": "blanche-capital",
    "titre": "M&A ANALYST, DEBUT JANVIER 2027 OU MARS 2027, STAGE",
    "url": "https://www.welcometothejungle.com/fr/companies/blanche-capital/jobs/m-a-analyst-debut-janvier-2027-stage_paris",
-   "lieu": "Paris, 75017, Paris, FR",
-   "contrat": "INTERN",
+   "lieu": "",
+   "contrat": "",
    "debut": "",
    "mentions_date": [
-    "M&A ANALYST, DEBUT JANVIER 2027 OU MARS 2027, STAGE",
-    "Nous recherchons un stagiaire pour un début au 4 janvier 2027 et un second pour un début au 1er mars 2027"
+    "M&A ANALYST, DEBUT JANVIER 2027 OU MARS 2027, STAGE"
    ],
-   "publie": "2026-10-15T08:28:11Z"
+   "publie": ""
   },
   {
    "source": "Welcome to the Jungle",
@@ -93,6 +92,19 @@
    "debut": "",
    "mentions_date": [
     "Stage Analyst M&A - Juillet 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "sefico-nexia",
+   "titre": "Stagiaire Consultant Consolidation - Janvier 2027 F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/nexia-sa/jobs/stagiaire-consultant-consolidation-janvier-2027-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Stagiaire Consultant Consolidation - Janvier 2027 F/H"
    ],
    "publie": ""
   },
