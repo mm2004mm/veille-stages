@@ -1,21 +1,8 @@
 {
- "collecte": "2026-11-30T16:34:43+00:00",
- "nb": 11,
- "note": "inflexion-points-technology: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; naxicap: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; raise: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; tikehau-capital: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; ardian: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; natixis: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; la-banque-postale: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape",
+ "collecte": "2026-12-02T17:31:57+00:00",
+ "nb": 62,
+ "note": "",
  "offres": [
-  {
-   "source": "Welcome to the Jungle",
-   "entreprise": "Cambon Partners",
-   "titre": "Analyste Fundraising / équipe généraliste - Stage Mars 2027",
-   "url": "https://www.welcometothejungle.com/fr/companies/cambon-partners/jobs/analyste-fundraising-stage-janvier-ou-mars-2027_paris",
-   "lieu": "Paris, 75008, Paris, FR",
-   "contrat": "INTERN",
-   "debut": "",
-   "mentions_date": [
-    "Analyste Fundraising / équipe généraliste - Stage Mars 2027"
-   ],
-   "publie": "2026-11-05T15:01:03Z"
-  },
   {
    "source": "Welcome to the Jungle",
    "entreprise": "Cambon Partners",
@@ -71,16 +58,17 @@
   },
   {
    "source": "Welcome to the Jungle",
-   "entreprise": "blanche-capital",
+   "entreprise": "Blanche Capital",
    "titre": "M&A ANALYST, DEBUT JANVIER 2027 OU MARS 2027, STAGE",
    "url": "https://www.welcometothejungle.com/fr/companies/blanche-capital/jobs/m-a-analyst-debut-janvier-2027-stage_paris",
-   "lieu": "",
-   "contrat": "",
+   "lieu": "Paris, 75017, Paris, FR",
+   "contrat": "INTERN",
    "debut": "",
    "mentions_date": [
-    "M&A ANALYST, DEBUT JANVIER 2027 OU MARS 2027, STAGE"
+    "M&A ANALYST, DEBUT JANVIER 2027 OU MARS 2027, STAGE",
+    "Nous recherchons un stagiaire pour un début au 4 janvier 2027 et un second pour un début au 1er mars 2027"
    ],
-   "publie": ""
+   "publie": "2026-10-15T08:28:11Z"
   },
   {
    "source": "Welcome to the Jungle",
@@ -141,6 +129,604 @@
    "mentions_date": [
     "Stagiaire - Expertise comptable LMNP - Janvier 2027 F/H"
    ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "inflexion-points-technology",
+   "titre": "Sell-side Tech M&A Internship - Start in Jan/Mar 2027",
+   "url": "https://www.welcometothejungle.com/fr/companies/inflexion-points-technology/jobs/sell-side-tech-m-a-internship-start-in-jan-mar-2027_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "naxicap",
+   "titre": "Stagiaire Analyste en Private Equity à Toulouse - Mars 2027 (6 mois)",
+   "url": "https://www.welcometothejungle.com/fr/companies/naxicap/jobs/stagiaire-analyste-en-private-equity_toulouse_NP_rwe9pRG",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Stagiaire Analyste en Private Equity à Toulouse - Mars 2027 (6 mois)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "naxicap",
+   "titre": "Stage Analyste Investor Relations Private Equity - Paris – Février 2027 (6 mois)",
+   "url": "https://www.welcometothejungle.com/fr/companies/naxicap/jobs/stage-analyste-investor-relations-private-equity-paris-fevrier-2027-6-mois_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Stage Analyste Investor Relations Private Equity - Paris – Février 2027 (6 mois)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "raise",
+   "titre": "Stage Analyste - Private Equity",
+   "url": "https://www.welcometothejungle.com/fr/companies/raise/jobs/analyste_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Fund Finance Infrastructure Stage - Mars 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/fund-finance-infrastructure-stage-mars-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Fund Finance Infrastructure Stage - Mars 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Capital Markets Stage - Mars 2027 \\| Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/capital-markets-stage-mars-2027-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Capital Markets Stage - Mars 2027 \\| Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/private-equity-semiconductor-stage-mars-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Private Equity-Co-investment Stage - Juillet 2027 \\| Paris (M/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/private-equity-co-investment-stage-juillet-2027-paris-m-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Private Equity-Co-investment Stage - Juillet 2027 \\| Paris (M/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 \\| Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/private-equity-infrastructure-stage-juillet-ou-septembre-2027-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 \\| Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Fund Finance Private Credit Stage - Janvier 2027 I Paris (M/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/fund-finance-private-credit-stage-janvier-2027-i-paris-m-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Fund Finance Private Credit Stage - Janvier 2027 I Paris (M/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "HR Learning Stage - Janvier 2027 I Paris (M/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/learning-intern-septembre-2026-ou-janvier-2027-i-paris-m-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "HR Learning Stage - Janvier 2027 I Paris (M/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Investor Relations Syndication Stage - Mars 2027 \\| Paris (M/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/investor-relations-syndication-stage-mars-2027-paris-m-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Investor Relations Syndication Stage - Mars 2027 \\| Paris (M/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Sustainability Real Assets Stage - Mars 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/sustainability-real-assets-stage-janvier-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Sustainability Real Assets Stage - Mars 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Data Scientist Stage - Mars 2027 \\| Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/data-sciencist-stage-mars-2027-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Data Scientist Stage - Mars 2027 \\| Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Support Vente Fixed Income F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-support-vente-fixed-income-f-h_paris_NATIX_Obo5xwb",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Ingénieur SDLC IA F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-ingenieur-sdlc-ia-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Ingénieur IA/ML F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-ingenieur-ia-ml-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Chef de projet junior F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-chef-de-projet-junior-f-h_paris_NATIX_1gXkPGO",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Strategy & Governance F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-strategy-governance-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Chef de Projet Technique - Immobilier (F/H)",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-chef-de-projet-technique-immobilier-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Syndication Financements Immobiliers F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-syndication-financements-immobiliers-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Chef de Produits Marketing B2B F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-chef-de-produits-marketing-b2b-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage-6 mois-Analyste Financier Épargne Salariale, Retraite F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-analyste-financier-epargne-salariale-retraite-f-h_paris_NATIX_V804MeN",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Commodity Structured Finance Analyst F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-commodity-structured-finance-analyst-f-h_paris_NATIX_AK41xVL",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Analyste de l'impacte / ESG F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-analyste-de-l-impacte-esg-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Data Analyst F/H - NIM",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-data-analyst-f-h-nim_paris_NATIX_JzzYxPg",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage-6mois-Gestionnaire Settlement Secondaire & Primaire-F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6mois-gestionnaire-settlement-secondaire-primaire-f-h_paris-13e-arrondissement",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Analyste Crédit Corporate Mid & Large Cap F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-analyste-credit-corporate-mid-large-cap-f-h_paris_NATIX_qYGxXzq",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Assistant Gérant Conseil F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-assistant-gerant-conseil-f-h_paris_NATIX_NXpGxLl",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Analyste Risque de Crédit F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-analyste-risque-de-credit-f-h_paris_NATIX_5j3N91K",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage-6mois-MarketOperations-Triparty&LiquidityManagement-F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6mois-marketoperations-triparty-liquiditymanagement-f-h_charenton-le-pont",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage-6mois-Market operations-Triparty&StockLoanManagement-F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6mois-market-operations-triparty-stockloanmanagement-f-h_charenton-le-pont",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Gestionnaire Reconciliation - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-gestionnaire-reconciliation-f-h_charenton-le-pont",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Chargé de Projets et Reportings - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-charge-de-projets-et-reportings-f-h_charenton-le-pont",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Assistant Banquier Privé F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-assistant-banquier-prive-f-h_paris_NATIX_3m1PVMm",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Assistant Secrétariat Général F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-assistant-secretariat-general-f-h_paris_NATIX_dAPPKlz",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Chargé d'Affaires Infra & Energy finance - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-charge-d-affaires-infra-energy-finance-f-h_paris-13e-arrondissement",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "STAGE - fiscaliste F/H (Juillet 2027)",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-fiscaliste-f-h_paris_LBP_8GR32qx",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "STAGE - fiscaliste F/H (Juillet 2027)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "STAGE - Fiscaliste F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-fiscaliste-f-h_paris_LBP_1VoDRbd",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Analyste comptable F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/analyste-comptable-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Chargé d'étude risques opérationnels F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-charge-d-etude-risques-operationnels-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Assistant Vendeur H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-assistant-vendeur-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Chargé.e de conformité Réglementaire en Cybersécurité - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-charge-e-de-conformite-reglementaire-en-cybersecurite-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Financement de Projets Energies Décarbonées (F/H)",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-assistant-charge-d-affaires-h-f_paris_LBP_w0XOwgD",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Assistant Chargé d'Affaires F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-assistant-charge-d-affaires-f-h_courbevoie",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "STAGE - Chargé de mission RSE F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-charge-de-mission-rse-f-h_paris_LBP_K6aOpXj",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Analyste Coverage institutionnels F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-analyste-coverage-institutionnels-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Testeur Quality Assurance H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-testeur-quality-assurance-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Ingénieur Développeur Back-end H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-ingenieur-developpeur-back-end-h-f_toulouse",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Chef.fe de projet Conformité Cyber et Résilience - GRADIGNAN - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-chef-fe-de-projet-conformite-cyber-et-resilience-gradignan-f-h_gradignan",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Chargé d'appui au développement commercial F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-charge-d-appui-au-developpement-commercial-f-h_nantes",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "la-banque-postale",
+   "titre": "Stage - Assistant Commercial - Saint Denis de La Réunion F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/stage-assistant-commercial-saint-denis-de-la-reunion-f-h_saint-denis",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
    "publie": ""
   }
  ]

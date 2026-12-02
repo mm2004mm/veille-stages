@@ -1,9 +1,9 @@
 {
- "collecte": "2026-12-01T17:13:26+00:00",
+ "collecte": "2026-12-02T17:23:42+00:00",
  "sources": {
   "bpce": {
    "ok": true,
-   "nb": 151,
+   "nb": 155,
    "note": ""
   },
   "bnp": {
@@ -13,13 +13,13 @@
   },
   "cacib": {
    "ok": true,
-   "nb": 18,
+   "nb": 16,
    "note": ""
   },
   "wttj": {
    "ok": true,
-   "nb": null,
-   "note": "pas prévu aujourd'hui"
+   "nb": 62,
+   "note": ""
   },
   "pages": {
    "ok": true,
