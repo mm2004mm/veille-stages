@@ -1,5 +1,5 @@
 {
- "collecte": "2026-12-13T06:00:52+00:00",
+ "collecte": "2026-12-14T05:47:55+00:00",
  "sources": {
   "bpce": {
    "ok": true,
@@ -18,13 +18,13 @@
   },
   "wttj": {
    "ok": true,
-   "nb": null,
-   "note": "pas prévu aujourd'hui"
+   "nb": 60,
+   "note": ""
   },
   "pages": {
    "ok": true,
-   "nb": null,
-   "note": "pas prévu aujourd'hui"
+   "nb": 19,
+   "note": ""
   }
  }
 }
