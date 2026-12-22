@@ -1,6 +1,6 @@
 {
- "collecte": "2026-12-21T22:43:43+00:00",
- "nb": 121,
+ "collecte": "2026-12-22T20:57:20+00:00",
+ "nb": 118,
  "note": "",
  "offres": [
   {
@@ -18,19 +18,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "Mirova",
-   "titre": "Stage - 6 mois - Analyste Investissement F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-investissement-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "oignez l’équipe Carbon Solutions, en tant qu' Analyste d'Investissement , pour un stage de 6 mois a partir de mars 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "AEW",
    "titre": "Stage - 6 mois - Data Analyst F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-data-analyst-f-h-2",
@@ -39,6 +26,19 @@
    "debut": "",
    "mentions_date": [
     "nez l’équipe de Data & IA d'AEW, qui recherche un Stagiaire Data Analyst, pour un stage de 6 mois à partir de janvier-mars 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "Mirova",
+   "titre": "Stage - 6 mois - Analyste Investissement F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-investissement-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "oignez l’équipe Carbon Solutions, en tant qu' Analyste d'Investissement , pour un stage de 6 mois a partir de mars 2027"
    ],
    "publie": ""
   },
@@ -84,13 +84,15 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "BRED Banque Populaire",
-   "titre": "STAGE - Assistant conseiller clientèle F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-f-h",
+   "entreprise": "Natixis CIB France",
+   "titre": "Stage - 6 mois - Chef de projet junior F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-chef-de-projet-junior-f-h",
    "lieu": "Paris",
    "contrat": "Stage",
    "debut": "",
-   "mentions_date": [],
+   "mentions_date": [
+    "Business Manager IT & Ops qui recherche un(e) chef(fe) de projet junior , pour un stage de 6 mois à partir de mars 2027"
+   ],
    "publie": ""
   },
   {
@@ -117,6 +119,17 @@
    "mentions_date": [
     "Localisation : 19 RUE MONTORGUEIL, PARIS 75001 Durée de la mission : Stage de 4 à 5 mois - à partir de janvier 2027 Vous êtes la candidate ou le candidat idéal(e) si : Vous êtes diplômé(e) d’un Bac+2 minimum et vous souh"
    ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "BRED Banque Populaire",
+   "titre": "STAGE - Assistant conseiller clientèle F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [],
    "publie": ""
   },
   {
@@ -171,19 +184,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "Mirova",
-   "titre": "Stage - 6 mois - Assistant Office Manager F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-office-manager-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "es de Direction, qui recherche un Stagiaire Assistant Office Management , pour un stage de 6 mois à partir de janvier 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Expert en Finance Durable F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-expert-en-finance-durable-f-h",
@@ -205,6 +205,19 @@
    "debut": "",
    "mentions_date": [
     "Informations complémentaires sur le poste Démarrage du stage en Février 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "Caisse d'Epargne Ile de France",
+   "titre": "Stage - Chargé d’Affaires entrepreneurs H/F",
+   "url": "https://recrutement.bpce.fr/job/stage-charge-daffaires-entrepreneurs-h-f",
+   "lieu": "Boulogne Billancourt",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "Modalités : • Stage de 6 mois à partir de janvier 2027 • Un éventail d’avantages s’offre à vous : • Titre restaurant • CSE attractif • Titre de transport rembo"
    ],
    "publie": ""
   },
@@ -263,6 +276,19 @@
   },
   {
    "source": "Site carrières (BPCE)",
+   "entreprise": "BRED Banque Populaire",
+   "titre": "STAGE - Assistant expert allocation d'actifs F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-assistant-expert-allocation-dactifs-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "Vous préparez un Master 1 ou un Master 2, êtes titulaire d’un Bac+3 minimum et recherchez un stage de 6 mois à compter du 16 février 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
    "entreprise": "BPCE SA",
    "titre": "Stage (6 mois) - Assistant Analyste Crédit - F/H - Paris",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-analyste-credit-f-h-paris",
@@ -271,6 +297,32 @@
    "debut": "",
    "mentions_date": [
     "xcel) / Maîtrise de VBA / Utilisation de l'IA Informations complémentaires sur le poste Démarrage du stage en janvier 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "AEW",
+   "titre": "Stage - 6 mois - Analyste Fonds d’Investissement Immobiliers F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-fonds-dinvestissement-immobiliers-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "qui recherche un Stagiaire Analyste Fonds d'Investissement Immobiliers , pour un stage de 6 mois à partir de mars 2026"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "Natixis CIB France",
+   "titre": "Stage - 6 mois - Client Relationship management Officer - F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-client-relationship-management-officer-f-h",
+   "lieu": "Charenton le pont",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "nt Relationship Management, qui recherche un Client relationship officer, pour un stage de 6 mois à partir de février/mars 2027"
    ],
    "publie": ""
   },
@@ -290,19 +342,6 @@
   {
    "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
-   "titre": "Stage - 6 mois - Digital Solutions Trade Finance F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-digital-solutions-trade-finance-f-h",
-   "lieu": "Charenton le pont",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "RM & Digital Solutions qui recherche un Digital Solutions Trade Finance , pour un stage de 6 mois à partir de mars 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Business Analyst “ePricing team” F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-business-analyst-epricing-team-f-h",
    "lieu": "Paris",
@@ -310,6 +349,19 @@
    "debut": "",
    "mentions_date": [
     "re équipe e-Pricing qui recherche un Business Analyst Junior pour un stage fin d’études de 6 mois à partir de Mars/Avril 2026"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "Natixis CIB France",
+   "titre": "Stage - 6 mois - Digital Solutions Trade Finance F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-digital-solutions-trade-finance-f-h",
+   "lieu": "Charenton le pont",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "RM & Digital Solutions qui recherche un Digital Solutions Trade Finance , pour un stage de 6 mois à partir de mars 2027"
    ],
    "publie": ""
   },
@@ -328,17 +380,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "Caisse d'Epargne Ile de France",
-   "titre": "Stage - Département Recouvrement Judiciaire H/F",
-   "url": "https://recrutement.bpce.fr/job/stage-departement-recouvrement-judiciaire-h-f",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "Natixis Interépargne",
    "titre": "Stage - 6 mois - Chef de produits marketing junior F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-chef-de-produits-marketing-junior-f-h",
@@ -352,15 +393,13 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "Banque Populaire Rives de Paris",
-   "titre": "Stagiaire Conception de contenus métier pour un assistant IA H/F",
-   "url": "https://recrutement.bpce.fr/job/stagiaire-conception-de-contenus-metier-pour-un-assistant-ia-h-f",
+   "entreprise": "Caisse d'Epargne Ile de France",
+   "titre": "Stage - Département Recouvrement Judiciaire H/F",
+   "url": "https://recrutement.bpce.fr/job/stage-departement-recouvrement-judiciaire-h-f",
    "lieu": "Paris",
    "contrat": "Stage",
    "debut": "",
-   "mentions_date": [
-    "Informations complémentaires sur le poste • Durée : 4 à 6 mois, idéalement 6 mois • Début souhaité : début mars • Rattachement : responsable du département Clients comptes • Lieu : Paris 13ème"
-   ],
+   "mentions_date": [],
    "publie": ""
   },
   {
@@ -373,6 +412,19 @@
    "debut": "",
    "mentions_date": [
     "s dédiés aux professionnels Participer à la vie quotidienne de l’agence Durée du stage : 6 mois - à partir de janvier 2027 Lieu du stage : 4 route de la Pyramide, Joiville-le-Pont Vous êtes la candidate ou le candidat idéal(e)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "Banque Populaire Rives de Paris",
+   "titre": "Stagiaire Conception de contenus métier pour un assistant IA H/F",
+   "url": "https://recrutement.bpce.fr/job/stagiaire-conception-de-contenus-metier-pour-un-assistant-ia-h-f",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "Informations complémentaires sur le poste • Durée : 4 à 6 mois, idéalement 6 mois • Début souhaité : début mars • Rattachement : responsable du département Clients comptes • Lieu : Paris 13ème"
    ],
    "publie": ""
   },
@@ -432,19 +484,6 @@
   {
    "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
-   "titre": "Stage - 6 mois - Assistant Risk Manager F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-risk-manager-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "ous rejoignez le Desk LCR Buffer, qui recherche un Assistant Risk Manager pour un stage de 6 mois à partir de janvier 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Gestionnaire Settlement Secondaire & Primaire - F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-gestionnaire-settlement-secondaire-primaire-f-h",
    "lieu": "Paris",
@@ -458,6 +497,19 @@
   {
    "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
+   "titre": "Stage - 6 mois - Assistant Risk Manager F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-risk-manager-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "ous rejoignez le Desk LCR Buffer, qui recherche un Assistant Risk Manager pour un stage de 6 mois à partir de janvier 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Investment Banking - ETNR Industry group F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-investment-banking-etnr-industry-group-f-h",
    "lieu": "Paris",
@@ -465,6 +517,19 @@
    "debut": "",
    "mentions_date": [
     "Natural Resources, qui recherche trois Analystes en Banque d'Investissement pour des stages de 6 mois : deux à pourvoir en juillet 2027 , et un en septembre 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "BRED Banque Populaire",
+   "titre": "STAGE - Assistant conseiller clientèle BRED ESPACE Tutelles F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-bred-espace-tutelles-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "ce téléphonique auprès de notre réseau d'agences métropole et outre-mer Durée du stage : 6 mois - à partir de janvier 2027 Lieu du stage : 4 route de la Pyramide, Joinville-le-Pont Vous êtes la candidate ou le candidat idéal(e)"
    ],
    "publie": ""
   },
@@ -496,19 +561,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "BRED Banque Populaire",
-   "titre": "STAGE - Assistant conseiller clientèle BRED ESPACE Tutelles F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-bred-espace-tutelles-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "ce téléphonique auprès de notre réseau d'agences métropole et outre-mer Durée du stage : 6 mois - à partir de janvier 2027 Lieu du stage : 4 route de la Pyramide, Joinville-le-Pont Vous êtes la candidate ou le candidat idéal(e)"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Analyste Sponsor Coverage F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-sponsor-coverage-f-h",
@@ -523,19 +575,6 @@
   {
    "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
-   "titre": "Stage - 6 mois - Chef de projet junior F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-chef-de-projet-junior-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "Business Manager IT & Ops qui recherche un(e) chef(fe) de projet junior , pour un stage de 6 mois à partir de Janvier 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Strategy & Governance F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-strategy-governance-f-h",
    "lieu": "Paris",
@@ -543,6 +582,19 @@
    "debut": "",
    "mentions_date": [
     "ejoignez notre équipe Strategy & Governance, qui recherche un stagiaire , pour un stage de 6 mois à partir de janvier 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "BRED Banque Populaire",
+   "titre": "STAGE - Assistant conseiller clientèle BRED ESPACE Outre-Mer F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-bred-espace-outre-mer-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "Durée du stage : 6 mois - à partir de janvier 2027 Lieu du stage : 4 route de la Pyramide, Joinville-le-Pont Vous êtes la candidate ou le candidat idéal(e)"
    ],
    "publie": ""
   },
@@ -574,33 +626,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "BRED Banque Populaire",
-   "titre": "STAGE - Assistant conseiller clientèle BRED ESPACE Outre-Mer F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-bred-espace-outre-mer-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "Durée du stage : 6 mois - à partir de janvier 2027 Lieu du stage : 4 route de la Pyramide, Joinville-le-Pont Vous êtes la candidate ou le candidat idéal(e)"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Caisse d'Epargne Ile de France",
-   "titre": "STAGE Assistant Banquier Privé H/F - Paris 1er",
-   "url": "https://recrutement.bpce.fr/job/stage-assistant-banquier-prive-h-f-paris-1er",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "Période souhaitée : à partir de Mars/Avril 2027 pour une durée de 6 mois",
-    "Modalités : • Stage de 6 mois à partir de Mars/Avril 2027 • Un éventail d’avantages s’offre à vous : -> Titre restaurant -> CSE attractif"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Transport & Environment Industry Group F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-transport-environment-industry-group-f-h",
@@ -609,19 +634,6 @@
    "debut": "",
    "mentions_date": [
     "verage de la Banque de Grande Clientèle, qui recherche trois Analystes Financiers pour des stages de 6 mois , à pourvoir : en mars 2027, en juillet 2027 et en septembre 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Natixis CIB France",
-   "titre": "Stage – 6 mois – Syndication Financements Immobiliers F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-syndication-financements-immobiliers-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "ication qui recherche un Assistant Syndication – Financements Immobiliers pour un stage de 6 mois à partir de janvier 2027"
    ],
    "publie": ""
   },
@@ -640,6 +652,19 @@
   },
   {
    "source": "Site carrières (BPCE)",
+   "entreprise": "Natixis CIB France",
+   "titre": "Stage – 6 mois – Syndication Financements Immobiliers F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-syndication-financements-immobiliers-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "ication qui recherche un Assistant Syndication – Financements Immobiliers pour un stage de 6 mois à partir de janvier 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
    "entreprise": "BPCE Lease",
    "titre": "Stage - 6 mois - Chargé de Recommercialisation (F/H) - Charenton",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-charge-de-recommercialisation-f-h-charenton",
@@ -649,17 +674,6 @@
    "mentions_date": [
     "missions Rejoignez BPCE Lease en tant que C hargé de Recommercialisation pour un stage de 6 mois à partir de janvier 2027 ! Les missions c’est important, l’équipe et l’environnement aussi … ! Au sein de la Direction des Affair"
    ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Caisse d'Epargne Ile de France",
-   "titre": "STAGE - Ingénieur Patrimonial - Paris Louvre 75",
-   "url": "https://recrutement.bpce.fr/job/stage-ingenieur-patrimonial-paris-louvre-75",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [],
    "publie": ""
   },
   {
@@ -689,20 +703,6 @@
   {
    "source": "Site carrières (BPCE)",
    "entreprise": "Caisse d'Epargne Ile de France",
-   "titre": "STAGE - CHARGÉ DE RECRUTEMENT H/F",
-   "url": "https://recrutement.bpce.fr/job/stage-charge-de-recrutement-h-f-2",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "Votre stage débuterait en janvier 2027",
-    "Informations complémentaires sur le poste Poste à pouvoir en Janvier 2027 Temps plein Lieu du stage: métro Bibliothèque François Mitterrand"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Caisse d'Epargne Ile de France",
    "titre": "Stage - Assistant Chargé d'affaires - Hauts-de-Seine 92 H/F",
    "url": "https://recrutement.bpce.fr/job/stage-assistant-charge-daffaires-hauts-de-seine-92-h-f",
    "lieu": "PUTEAUX",
@@ -715,14 +715,14 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "BPCE Assurances IARD",
-   "titre": "Stage - 6 mois - Pilotage Risques IARD et investissements",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-pilotage-risques-iard-et-investissements",
+   "entreprise": "Natixis CIB France",
+   "titre": "Stage - 6 mois - Assistant Chargé d'Affaires - Critical Metals & Mobility F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-charge-daffaires-critical-metals-mobility-f-h",
    "lieu": "Paris",
    "contrat": "Stage",
    "debut": "",
    "mentions_date": [
-    "BPCE pour un Stage - P ilotage des risques IARD et investissements (H/F) pour une durée de 6 mois à partir de Janvier 2027! Les missions c’est important, l’équipe et l’environnement aussi … ! Vous intégrez au sein de la Directi"
+    "s & Mobility de la Banque, qui recherche un Assistant Chargé d’Affaires , pour un stage de 6 mois à partir de janvier/février 2027"
    ],
    "publie": ""
   },
@@ -741,14 +741,28 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "Natixis CIB France",
-   "titre": "Stage - 6 mois - Assistant Chargé d'Affaires - Critical Metals & Mobility F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-charge-daffaires-critical-metals-mobility-f-h",
+   "entreprise": "Caisse d'Epargne Ile de France",
+   "titre": "STAGE - CHARGÉ DE RECRUTEMENT H/F",
+   "url": "https://recrutement.bpce.fr/job/stage-charge-de-recrutement-h-f-2",
    "lieu": "Paris",
    "contrat": "Stage",
    "debut": "",
    "mentions_date": [
-    "s & Mobility de la Banque, qui recherche un Assistant Chargé d’Affaires , pour un stage de 6 mois à partir de janvier/février 2027"
+    "Votre stage débuterait en janvier 2027",
+    "Informations complémentaires sur le poste Poste à pouvoir en Janvier 2027 Temps plein Lieu du stage: métro Bibliothèque François Mitterrand"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "BPCE Assurances IARD",
+   "titre": "Stage - 6 mois - Pilotage Risques IARD et investissements",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-pilotage-risques-iard-et-investissements",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "BPCE pour un Stage - P ilotage des risques IARD et investissements (H/F) pour une durée de 6 mois à partir de Janvier 2027! Les missions c’est important, l’équipe et l’environnement aussi … ! Vous intégrez au sein de la Directi"
    ],
    "publie": ""
   },
@@ -806,6 +820,19 @@
   },
   {
    "source": "Site carrières (BPCE)",
+   "entreprise": "Caisse d'Epargne Ile de France",
+   "titre": "Stage - Assistant Chargé d'Affaires Entreprises - Seine-Saint-Denis (93) H/F",
+   "url": "https://recrutement.bpce.fr/job/stage-assistant-charge-daffaires-entreprises-seine-saint-denis-93-h-f",
+   "lieu": "Saint-Denis",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "Modalités : Stage de 6 mois à partir de janvier/mars 2027 Un éventail d’avantages s’offre à vous : Titre restaurant CSE attractif Titre de transport remboursé à 5"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
    "entreprise": "BPCE Car Lease",
    "titre": "Stage - 6 mois - Consultant Organisation et Efficacité Opérationnelle (F/H) - Charenton",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-consultant-organisation-et-efficacite-operationnelle-f-h-charenton",
@@ -832,19 +859,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "Caisse d'Epargne Ile de France",
-   "titre": "Stage - Assistant Chargé d'Affaires Entreprises - Seine-Saint-Denis (93) H/F",
-   "url": "https://recrutement.bpce.fr/job/stage-assistant-charge-daffaires-entreprises-seine-saint-denis-93-h-f",
-   "lieu": "Saint-Denis",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "Modalités : Stage de 6 mois à partir de janvier/mars 2027 Un éventail d’avantages s’offre à vous : Titre restaurant CSE attractif Titre de transport remboursé à 5"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "BRED Banque Populaire",
    "titre": "STAGE - Assistant chef de projets marketing F/H",
    "url": "https://recrutement.bpce.fr/job/stage-assistant-chef-de-projets-marketing-f-h",
@@ -858,19 +872,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "BPCE VIE",
-   "titre": "Stage - 6 mois - Chargé d'études ALM F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-charge-detudes-alm-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "Poste et missions Rejoignez BPCE en tant que Chargé d'études ALM pour un stage à partir de février 2027! Au sein de la direction des Risques, et du département Mesure du Risque et Gestion Actif Passif, vous r"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Ingénieur IA/ML - Back Office Summit Securities F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-ingenieur-ia-ml-back-office-summit-securities-f-h",
@@ -879,6 +880,19 @@
    "debut": "",
    "mentions_date": [
     "erche un(e) ingénieur(e) en intelligence artificielle et machine learning pour un stage de 6 mois à partir de janvier 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "BPCE VIE",
+   "titre": "Stage - 6 mois - Chargé d'études ALM F/H",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-charge-detudes-alm-f-h",
+   "lieu": "Paris",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "Poste et missions Rejoignez BPCE en tant que Chargé d'études ALM pour un stage à partir de février 2027! Au sein de la direction des Risques, et du département Mesure du Risque et Gestion Actif Passif, vous r"
    ],
    "publie": ""
   },
@@ -925,19 +939,6 @@
   {
    "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
-   "titre": "Stage - 6 mois - Juriste financier F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-juriste-financier-f-h-2",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "atives & Securities Financing (EDSF) qui recherche un Juriste Financier , pour un stage de 6 mois à partir de juillet 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Coverage Tech F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-coverage-tech-f-h",
    "lieu": "Paris",
@@ -974,19 +975,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "BPCE Lease",
-   "titre": "Stage - 6 mois - Juriste Immobilier (F/H) - Charenton",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-juriste-immobilier-f-h-charenton",
-   "lieu": "Charenton-le-Pont",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "Poste et missions Rejoignez BPCE Lease en tant que Juriste Immobilier pour un stage de 6 mois à partir de janvier 2027 ! Les missions c’est important, l’équipe et l’environnement aussi … ! Au sein du pôle immobilier de la D"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "Natixis CIB France",
    "titre": "Stage - 6 mois - Analyste Crédit Corporate Mid & Large Cap F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-credit-corporate-mid-large-cap-f-h",
@@ -995,6 +983,19 @@
    "debut": "",
    "mentions_date": [
     "nt Portfolio Management, qui recherche deux Analyste Crédit Corporate Mid & Large pour des stages de 6 mois , à pourvoir en janvier 2027 et en mars 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Site carrières (BPCE)",
+   "entreprise": "BPCE Lease",
+   "titre": "Stage - 6 mois - Juriste Immobilier (F/H) - Charenton",
+   "url": "https://recrutement.bpce.fr/job/stage-6-mois-juriste-immobilier-f-h-charenton",
+   "lieu": "Charenton-le-Pont",
+   "contrat": "Stage",
+   "debut": "",
+   "mentions_date": [
+    "Poste et missions Rejoignez BPCE Lease en tant que Juriste Immobilier pour un stage de 6 mois à partir de janvier 2027 ! Les missions c’est important, l’équipe et l’environnement aussi … ! Au sein du pôle immobilier de la D"
    ],
    "publie": ""
   },
@@ -1105,19 +1106,6 @@
   },
   {
    "source": "Site carrières (BPCE)",
-   "entreprise": "Natixis CIB France",
-   "titre": "Stage - 6 mois - Quants XVA Développement d'outils quantitatifs et d'assistants intelligents F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-quants-xva-developpement-doutils-quantitatifs-et-dassistants-intelligents-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "e en Développement d'outils quantitatifs et d'assistants intelligents , pour un stage de 6 mois , à partir d' avril 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
    "entreprise": "Natixis Wealth Management",
    "titre": "Stage - 6 mois - Assistant Banquier Privé F/H",
    "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-banquier-prive-f-h",
@@ -1125,19 +1113,6 @@
    "contrat": "Stage",
    "debut": "",
    "mentions_date": [],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "Natixis CIB France",
-   "titre": "Stage - 6 mois - Chargé de conformité aux sanctions internationales F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-charge-de-conformite-aux-sanctions-internationales-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "ions, qui recherche un chargé de conformité aux sanctions internationales pour un stage de 6 mois à partir de janvier 2027"
-   ],
    "publie": ""
   },
   {
@@ -1259,19 +1234,6 @@
    "contrat": "Stage",
    "debut": "",
    "mentions_date": [],
-   "publie": ""
-  },
-  {
-   "source": "Site carrières (BPCE)",
-   "entreprise": "AEW",
-   "titre": "Stage - 6 mois - Analyste Fonds d’Investissement Immobiliers F/H",
-   "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-fonds-dinvestissement-immobiliers-f-h",
-   "lieu": "Paris",
-   "contrat": "Stage",
-   "debut": "",
-   "mentions_date": [
-    "qui recherche un Stagiaire Analyste Fonds d'Investissement Immobiliers , pour un stage de 6 mois à partir de janvier 2026"
-   ],
    "publie": ""
   },
   {
