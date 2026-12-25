@@ -1,7 +1,7 @@
 {
- "collecte": "2026-12-23T20:52:33+00:00",
- "nb": 7,
- "note": "inflexion-points-technology: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; naxicap: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; raise: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; tikehau-capital: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; ardian: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; natixis: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape; la-banque-postale: 429 Client Error: Too Many Requests for url: https://api.firecrawl.dev/v2/scrape",
+ "collecte": "2026-12-25T20:47:48+00:00",
+ "nb": 47,
+ "note": "",
  "offres": [
   {
    "source": "Welcome to the Jungle",
@@ -72,19 +72,6 @@
   {
    "source": "Welcome to the Jungle",
    "entreprise": "sefico-nexia",
-   "titre": "Stagiaire Consultant Consolidation - Janvier 2027",
-   "url": "https://www.welcometothejungle.com/fr/companies/nexia-sa/jobs/stagiaire-consultant-consolidation-janvier-2027_paris",
-   "lieu": "",
-   "contrat": "",
-   "debut": "",
-   "mentions_date": [
-    "Stagiaire Consultant Consolidation - Janvier 2027"
-   ],
-   "publie": ""
-  },
-  {
-   "source": "Welcome to the Jungle",
-   "entreprise": "sefico-nexia",
    "titre": "Stagiaire Audit et Conseil RSE – Janvier 2027",
    "url": "https://www.welcometothejungle.com/fr/companies/nexia-sa/jobs/stagiaire-audit-et-conseil-rse-janvier-2027_paris",
    "lieu": "",
@@ -93,6 +80,489 @@
    "mentions_date": [
     "Stagiaire Audit et Conseil RSE – Janvier 2027"
    ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "naxicap",
+   "titre": "Stagiaire Analyste en Private Equity à Toulouse - Mars 2027 (6 mois)",
+   "url": "https://www.welcometothejungle.com/fr/companies/naxicap/jobs/stagiaire-analyste-en-private-equity_toulouse_NP_rwe9pRG",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Stagiaire Analyste en Private Equity à Toulouse - Mars 2027 (6 mois)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "raise",
+   "titre": "Accompagnement d'associations - Stage",
+   "url": "https://www.welcometothejungle.com/fr/companies/raise/jobs/stage-assistant-e-ngo-program-lead-raise-sherpas-associations_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "raise",
+   "titre": "Stage Analyste - Private Equity",
+   "url": "https://www.welcometothejungle.com/fr/companies/raise/jobs/analyste_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "tikehau-capital",
+   "titre": "Internship – Communications, Foundation & Sponsorship (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/tikehau-capital/jobs/internship-communications-foundation-sponsorship-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "tikehau-capital",
+   "titre": "Internship - Financial Analyst (H/F) - February 2027",
+   "url": "https://www.welcometothejungle.com/fr/companies/tikehau-capital/jobs/internship-financial-analyst-h-f-march-2027_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Internship - Financial Analyst (H/F) - February 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "tikehau-capital",
+   "titre": "Internship - Sales Assistant (Private Wealth Solutions Group) (H/F) - February 2027",
+   "url": "https://www.welcometothejungle.com/fr/companies/tikehau-capital/jobs/internship-sales-assistant-private-wealth-solutions-group-h-f-february-2027_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Internship - Sales Assistant (Private Wealth Solutions Group) (H/F) - February 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "tikehau-capital",
+   "titre": "Internship - Legal Officer - Luxembourg - March 2027",
+   "url": "https://www.welcometothejungle.com/fr/companies/tikehau-capital/jobs/internship-legal-officer-luxembourg-march-2027_luxembourg",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Internship - Legal Officer - Luxembourg - March 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "tikehau-capital",
+   "titre": "Investment Specialist (Analyst) - Private Debt - London",
+   "url": "https://www.welcometothejungle.com/fr/companies/tikehau-capital/jobs/investment-specialist-analyst-private-debt-london_london",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "tikehau-capital",
+   "titre": "CP - Internship - Fund Operations (H/F) - March 2027",
+   "url": "https://www.welcometothejungle.com/fr/companies/tikehau-capital/jobs/cp-internship-fund-operations-h-f-march-2027_luxembourg",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "CP - Internship - Fund Operations (H/F) - March 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "tikehau-capital",
+   "titre": "Internship- Compliance officer (H/F) -March 2027",
+   "url": "https://www.welcometothejungle.com/fr/companies/tikehau-capital/jobs/internship-compliance-officer-h-f-march-2027_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Internship- Compliance officer (H/F) -March 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "tikehau-capital",
+   "titre": "Internship - Private Debt and Private Equity - Frankfurt - April 2027",
+   "url": "https://www.welcometothejungle.com/fr/companies/tikehau-capital/jobs/internship-private-debt-and-private-equity-frankfurt-april-2027_frankfurt-am-main",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Internship - Private Debt and Private Equity - Frankfurt - April 2027"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Audit Interne Stage - Février 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/audit-interne-stage-fevrier-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Audit Interne Stage - Février 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Capital Markets - Financing & IT Stage - Mars 2027 \\| Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/capital-markets-financing-it-stage-mars-2027-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Capital Markets - Financing & IT Stage - Mars 2027 \\| Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Private Equity Semiconductor Stage - Juillet ou Septembre 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/private-equity-semiconductor-stage-juillet-ou-septembre-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Private Equity Semiconductor Stage - Juillet ou Septembre 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Sustainability Real Assets Stage - Mars 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/sustainability-real-assets-stage-janvier-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Sustainability Real Assets Stage - Mars 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Legal Corporate Stage - Juillet 2027 I Paris (M/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/legal-corporate-stage-juillet-2027-i-paris-m-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Legal Corporate Stage - Juillet 2027 I Paris (M/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Legal-Structuration Stage - Juillet 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/legal-structuration-stage-juillet-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Legal-Structuration Stage - Juillet 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Fund Finance Infrastructure Stage - Mars 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/fund-finance-infrastructure-stage-mars-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Fund Finance Infrastructure Stage - Mars 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/private-equity-semiconductor-stage-mars-2027-i-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "ardian",
+   "titre": "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 \\| Paris (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ardian/jobs/private-equity-infrastructure-stage-juillet-ou-septembre-2027-paris-h-f_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [
+    "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 \\| Paris (H/F)"
+   ],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Analyste Fonds Investissement Immobiliers F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-analyste-fonds-investissement-immobiliers-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Client Relationship management Officer - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-client-relationship-management-officer-f-h_charenton-le-pont",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Primaire Compte Propre - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-primaire-compte-propre-f-h_charenton-le-pont",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Data Analyst F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-data-analyst-f-h_paris_NATIX_94jJ99k",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Cash Management for Fintechs F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-cash-management-for-fintechs-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Assistant Structureur GSF F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-assistant-structureur-gsf-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage-6mois - Automatisation contrôles de Data Quality-F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6mois-automatisation-controles-de-data-quality-f-h_charenton-le-pont",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6mois - Data Ingénieur - Moteur calcul générique F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6mois-data-ingenieur-ms-pnl-moteur-calcul-gene-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Analyste quantitatif senior CDD 6 mois (F/H)-Ostrum",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/analyste-quantitatif-senior-cdd-6-mois-f-h-ostrum_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Alternative Credit Structuring F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-alternative-credit-structuring-f-h_paris_NATIX_zMj5y0K",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage-6mois-Optimisation contrôles dépositaire titrisation-F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6mois-optimisation-controles-depositaire-titrisation-f-h_paris-13e-arrondissement",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Ingénierie Financière Quantitative F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-ingenierie-financiere-quantitative-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Gestionnaire Settlement - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-gestionnaire-settlement-f-h_charenton-le-pont_NATIX_OD2PWzb",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Auditeur Interne (F/H) - CDD 7 mois - NIM",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/auditeur-interne-f-h-cdd-7-mois-nim_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage 6 mois - Business Management IT & Ops F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-business-management-it-ops-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Technology Risk Management Analyst (F/H) - NWM",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/technology-risk-management-analyst-f-h-nwm_charenton-le-pont",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Investissements Durables F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-investissements-durables-f-h_paris_NATIX_600Q3zx",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Chef de produits marketing junior F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-chef-de-produits-marketing-junior-f-h_paris",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Chargé de Communication F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-charge-de-communication-f-h_paris_NATIX_MjGQxez",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Analyste Expertises & Reporting F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-analyste-expertises-reporting-f-h_paris_NATIX_Ro13Kdp",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
+   "publie": ""
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "entreprise": "natixis",
+   "titre": "Stage - 6 mois - Analyste Quantitatif Risques F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-analyste-quantitatif-risques-f-h_paris_NATIX_WRR20z",
+   "lieu": "",
+   "contrat": "",
+   "debut": "",
+   "mentions_date": [],
    "publie": ""
   }
  ]
